@@ -2,7 +2,7 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/splashLayout"
     android:orientation="vertical"
-    android:background="@color/teal_200"
+    android:background="@color/black"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="20dp"
@@ -14,51 +14,49 @@
         android:orientation="vertical"
         android:gravity="center">
 
-
-     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:fontFamily="cursive"
-        android:gravity="center"
-        android:text="CAMPSITE COMMANDER"
-        android:textColor="@color/black"
-        android:textSize="30sp"
-        android:textStyle="bold"
-        />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:text="CAMPSITE COMMANDER"
+            android:textColor="@color/pink_primary"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:shadowColor="@color/pink_light"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            />
 
         <ImageView
             android:layout_width="100dp"
             android:layout_height="100dp"
-            android:res="@drawable/fire"
-            android:contentDescription="App logo"/>
+            android:src="@drawable/fire"
+            android:contentDescription="App logo"
+            android:layout_marginTop="16dp"/>
 
-     <Button
-        android:id="@+id/bntStart"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="START"
-        android:textColor="@color/black"
-        />
-     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="20dp"
-        android:text="Developed by Amahle Ngubane"
-        android:textStyle="italic"
-        android:textSize="20dp"
-        android:textColor="@color/black"
-        android:gravity="bottom"
-         android:layout_marginTop="20dp"
-        />
-     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="20dp"
-        android:text="ST10524180"
-        android:textSize="20sp"
-        android:textStyle="italic"
-        android:textColor="@color/black"
-        android:gravity="bottom"
-         android:layout_marginTop="18dp"
-        />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Developed by Amahle Ngubane"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:textColor="@color/pink_text"
+            android:gravity="bottom"
+            android:layout_marginTop="40dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ST10524180"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:textColor="@color/pink_text"
+            android:gravity="bottom"
+            android:layout_marginTop="4dp"
+            />
     </LinearLayout>
 
- </RelativeLayout>
+</RelativeLayout>

@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
     android:orientation="vertical"
-    android:background="@color/teal_200"
+    android:background="@color/black"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:gravity="center"
-    android:visibility="visible"
+    android:visibility="gone"
    >
 
     <LinearLayout
@@ -15,63 +16,113 @@
         android:orientation="vertical"
         android:gravity="center">
 
-     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Campsite Commander"
-        android:textSize="30sp"
-        android:textColor="@color/black"
-        android:textStyle="italic"
-        android:fontFamily="cursive"
-        android:layout_marginTop="30dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CAMPSITE COMMANDER"
+            android:textSize="30sp"
+            android:textColor="@color/pink_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginTop="30dp"/>
 
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/pink_primary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
 
-
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADD NEW GEAR"
+            android:textColor="@color/pink_text"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"
+            android:layout_gravity="start"/>
 
         <EditText
             android:id="@+id/editItemName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Item name"/>
+            android:background="@drawable/edittext_sharp"
+            android:hint="Item name"
+            android:textColor="@color/white"
+            android:textColorHint="#88FFFFFF"
+            android:padding="12dp"/>
 
         <Spinner
             android:id="@+id/spinnerCategory"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Category"/>
+            android:layout_height="48dp"
+            android:background="@drawable/edittext_sharp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
 
         <EditText
             android:id="@+id/editQuantity"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Quantity"/>
+            android:background="@drawable/edittext_sharp"
+            android:hint="Quantity"
+            android:textColor="@color/white"
+            android:textColorHint="#88FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
 
         <EditText
             android:id="@+id/editComments"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Comments"/>
+            android:background="@drawable/edittext_sharp"
+            android:hint="Comments"
+            android:textColor="@color/white"
+            android:textColorHint="#88FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
 
         <Button
             android:id="@+id/bntAddGear"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add Gear"
-            android:layout_marginTop="15dp"/>
+            android:text="ADD GEAR"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/btn_pink_sharp"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/pink_primary"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp" />
+
         <TextView
             android:id="@+id/txtTotal"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Total Items Packed"/>
+            android:text="Total Items Packed: 0"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@color/dark_gray"
+            android:padding="16dp"/>
+
         <Button
             android:id="@+id/bntCheckList"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="View Check List"/>
+            android:text="VIEW DETAILED CHECKLIST"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/btn_dark_sharp"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
 
-
-
-
-
-</LinearLayout>
+    </LinearLayout>
 </ScrollView>

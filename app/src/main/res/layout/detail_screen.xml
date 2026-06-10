@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/detailsLayout"
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/teal_200"
+    android:background="@color/black"
     android:padding="20dp"
-    android:gravity="center">
+    android:gravity="center"
+    android:visibility="gone">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -14,34 +16,60 @@
         android:orientation="vertical"
         android:gravity="center">
 
-     <TextView
-         android:layout_width="match_parent"
-         android:layout_height="79dp"
-         android:fontFamily="cursive"
-         android:gravity="center"
-         android:text="Campsite Commander"
-         android:textColor="@color/black"
-         android:textSize="30sp"
-         android:textStyle="italic"
-         android:padding="20dp"
-         android:layout_marginTop="30dp"
-         android:layout_marginBottom="100dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:text="CAMPSITE COMMANDER"
+            android:textColor="@color/pink_primary"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:shadowColor="@color/pink_light"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"/>
 
-     <TextView
-         android:id="@+id/txtDetails"
-         android:layout_width="match_parent"
-         android:layout_height="wrap_content"
-         android:text="Detail"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/pink_primary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DETAILED CHECKLIST"
+            android:textColor="@color/pink_text"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"
+            android:layout_gravity="start"/>
 
-     <Button
-         android:id="@+id/bntBackToBase"
-         android:layout_width="wrap_content"
-         android:layout_height="wrap_content"
-         android:text="Back to Base"
-         android:textColor="@color/black"
-         />
+        <TextView
+            android:id="@+id/txtDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detail"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:background="@color/dark_gray"
+            android:padding="16dp"
+            android:lineSpacingExtra="4dp"/>
 
+        <Button
+            android:id="@+id/bntBackToBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK TO BASE"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/btn_pink_sharp"
+            android:padding="12dp"
+            android:layout_marginTop="24dp"/>
 
- </LinearLayout>
+    </LinearLayout>
 </ScrollView>
