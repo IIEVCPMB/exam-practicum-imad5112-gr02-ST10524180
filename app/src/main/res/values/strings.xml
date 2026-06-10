@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">Campsite commander</string>
+    <string name="app_name">Campsite Commander</string>
+    <string name="splash_subtitle">Adventure Awaits</string>
+    <string name="total_items_packed">Total Items Packed</string>
+    <string name="add_gear">Add Gear</string>
+    <string name="view_checklist">View Detailed Checklist</string>
+    <string name="detailed_checklist">Detailed Checklist</string>
+    <string name="back_to_base">Back to Base</string>
+    <string name="item_name_label">Item Name</string>
+    <string name="category_label">Category</string>
+    <string name="comment_label">Comment</string>
+    <string name="please_complete_fields">Please complete all fields</string>
+    <string name="gear_added">Gear Added Successfully</string>
+    <string name="add_new_gear">Add New Gear</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
 </resources>

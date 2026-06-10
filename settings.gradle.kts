@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Campsite commander"
+rootProject.name = "imadsubmission"
 include(":app")
  
