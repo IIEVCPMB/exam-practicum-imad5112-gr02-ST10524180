@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/teal_200"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+     <TextView
+         android:layout_width="match_parent"
+         android:layout_height="79dp"
+         android:fontFamily="cursive"
+         android:gravity="center"
+         android:text="Campsite Commander"
+         android:textColor="@color/black"
+         android:textSize="30sp"
+         android:textStyle="italic"
+         android:padding="20dp"
+         android:layout_marginTop="30dp"
+         android:layout_marginBottom="100dp"/>
+
+     <TextView
+         android:id="@+id/txtDetails"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:text="Detail"/>
+
+
+     <Button
+         android:id="@+id/bntBackToBase"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Back to Base"
+         android:textColor="@color/black"
+         />
+
+
+ </LinearLayout>
+</ScrollView>
